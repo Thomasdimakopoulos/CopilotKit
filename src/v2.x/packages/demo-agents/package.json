@@ -9,8 +9,8 @@
     "dist"
   ],
   "scripts": {
-    "build": "node init && tsup",
-    "dev": "node init && tsup --watch",
+    "build": "node initiate && tsup",
+    "dev": "node initiate && tsup --watch",
     "check-types": "tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run",

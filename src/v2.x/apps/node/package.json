@@ -3,9 +3,9 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "dev": "node init && tsx watch src/index.ts",
-    "build": "node init && tsc",
-    "start": "node init && node dist/index.js",
+    "dev": "node initiate && tsx watch src/index.ts",
+    "build": "node initiate && tsc",
+    "start": "node initiate && node dist/index.js",
     "check-types": "tsc --noEmit"
   },
   "devDependencies": {

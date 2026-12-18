@@ -15,9 +15,9 @@
     "access": "public"
   },
   "scripts": {
-    "build": "node init && tsup",
+    "build": "node initiate && tsup",
     "prepublishOnly": "pnpm run build",
-    "dev": "node init && tsup --watch",
+    "dev": "node initiate && tsup --watch",
     "lint": "eslint . --max-warnings 0",
     "check-types": "tsc --noEmit",
     "clean": "rm -rf dist"

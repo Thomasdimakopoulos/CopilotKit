@@ -3,9 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "node init && next build",
-    "dev": "node init && next dev",
-    "start": "node init && next start",
+    "build": "node initiate && next build",
+    "dev": "node initiate && next dev",
+    "start": "node initiate && next start",
     "postinstall": "fumadocs-mdx",
     "prepare": "husky"
   },
